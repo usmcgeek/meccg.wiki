@@ -16,7 +16,7 @@ There are four main styles at the moment: Remastered, Remastered Challenge, and 
 ![Image of Set Choice Screen](https://osdgeek.files.wordpress.com/2020/08/meccg_styles.png)
 
 Upon launching, check out the "Set Info" tab.  Here you will find a bunch of options.
-![Set Info Tab](https://osdgeek.files.wordpress.com/2020/07/set_info_tab.png)
+![Set Info Tab](https://osdgeek.files.wordpress.com/2020/08/mse_set_info.png)
 
 The first section covers:
 * Name: the Set Name
