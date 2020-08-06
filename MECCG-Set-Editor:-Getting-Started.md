@@ -13,6 +13,8 @@ Edit - Preferences - Display.  Make sure to leave "Use zoom and rotation setting
 # Basics: Styles and Set Options
 There are four main styles at the moment: Remastered, Remastered Challenge, and Classic (Upscaled versions of the old templates - with minor improvements), and the Full Art style from Chan.
 
+![Image of Set Choice Screen](https://osdgeek.files.wordpress.com/2020/08/meccg_styles.png)
+
 Upon launching, check out the "Set Info" tab.  Here you will find a bunch of options.
 ![Set Info Tab](https://osdgeek.files.wordpress.com/2020/07/set_info_tab.png)
 
