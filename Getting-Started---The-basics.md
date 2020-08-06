@@ -10,7 +10,7 @@ On first launch, make sure to set your zoom preferences.  I find that 66% works 
 Edit - Preferences - Display.  Make sure to leave "Use zoom and rotation settings when exporting" UNCHECKED
 
 # Basics: Styles and Set Options
-There are three main styles at the moment: Remastered, Remastered Challenge, and Classic (Upscaled versions of the old templates - with minor improvements)
+There are four main styles at the moment: Remastered, Remastered Challenge, and Classic (Upscaled versions of the old templates - with minor improvements), and the Full Art style from Chan.
 
 Upon launching, check out the "Set Info" tab.  Here you will find a bunch of options.
 ![Set Info Tab](https://osdgeek.files.wordpress.com/2020/07/set_info_tab.png)
