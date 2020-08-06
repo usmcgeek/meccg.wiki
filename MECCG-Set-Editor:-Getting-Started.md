@@ -2,6 +2,7 @@
 For best results, clone the repo using GitHub to a folder on your computer.  This will ensure you can easily sync the latest changes to the Game and Style files, and any new templates I add.
 
 Simply launch the application from that folder.
+ * There is a zip file of meccg fonts, make sure you extract that and install any that you don't have.
 
 If you are manually downloading: when there is a new version of the data folder, you will want to delete ALL contents of the data folder and replace them with the new contents.  If you are cloning the repo, simply use GitHub to sync the latest changes.
 
