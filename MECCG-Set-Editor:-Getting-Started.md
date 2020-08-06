@@ -26,7 +26,7 @@ The first section covers:
 Following Sections are options:
 * Challengedeck: Used to assign the Challenge Deck letter for Challenge Deck styles
 * Symbol: Sets the Rune in the lower right for Set Identification
-* NEW - Card icon: Choice of images for Card Icons in lower right. (Several available - to use Custom, open the "meccg-remastered.mse-include/card-icons/icon_custom.png file with Photoshop or GIMP.  Add your icon and save the file over existing icon_custom.png.
+* NEW - Card icon: Choice of images for Card Icons in lower right. (Several available - to use Custom, open the "meccg.mse-game/card-icons/icon_custom.png file with Photoshop or GIMP.  Add your icon and save the file over existing icon_custom.png.
 * Copyright: Set the value of the Copyright Line at the bottom of the card
 * Border Color: Choose the Card Frame Border Color from selection or specify a custom color.
 * Automatic Card Numbers: Places card numbers on the bottom right of the card.  Format is 001/100. Numbering is Automatic
